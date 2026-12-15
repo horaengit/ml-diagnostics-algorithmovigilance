@@ -1,0 +1,19 @@
+# Raw GEO archives (downloaded automatically via scripts)
+data/
+
+# Manuscript drafts (keep out of public code repository during peer review)
+manuscript/
+scripts/build_docx.py
+
+# Generated large JSON/PNG artifacts (tables are tracked; figures regenerated on run)
+results/audit_summary.json
+results/human_cohort_summary.json
+results/figures/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

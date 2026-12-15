@@ -1,0 +1,20 @@
+{
+  "L2_Ridge": {
+    "raw_pos_rate": 0.82,
+    "raw_pos_count": 41,
+    "recal_pos_rate": 0.24,
+    "recal_pos_count": 12,
+    "raw_mean_prob": 0.7679598845419394,
+    "recal_mean_prob": 0.33585338172978235,
+    "n_t3": 50
+  },
+  "L1_LASSO": {
+    "raw_pos_rate": 0.64,
+    "raw_pos_count": 32,
+    "recal_pos_rate": 0.3,
+    "recal_pos_count": 15,
+    "raw_mean_prob": 0.6002745177097507,
+    "recal_mean_prob": 0.33964959569865727,
+    "n_t3": 50
+  }
+}
