@@ -1,13 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this audit pipeline, please cite the accompanying Biochemia Medica manuscript."
-title: "EFLM AI/ML Validation Audit for High-Dimensional Molecular Diagnostic Classifiers"
+message: "If you use this algorithmovigilance audit pipeline, please cite the accompanying manuscript."
+title: "Pre-Deployment Algorithmovigilance for Machine-Learning Molecular Diagnostics"
 version: 1.0.0
 date-released: 2026-12-15
 license: MIT
+repository-code: "https://github.com/horaengit/ml-diagnostics-algorithmovigilance"
 keywords:
+  - algorithmovigilance
+  - calibration drift
+  - model monitoring
+  - local verification
   - machine learning
   - molecular diagnostics
-  - biostatistics
-  - EFLM checklist
-  - calibration
-  - laboratory medicine
