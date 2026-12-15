@@ -1,8 +1,8 @@
-# Methodological Audit of High-Dimensional Molecular Diagnostic Classifiers (EFLM AI/ML Checklist)
+# Pre-Deployment Algorithmovigilance for Machine-Learning Molecular Diagnostics
 
 Reproducible analysis pipeline and benchmark results accompanying the manuscript:
 
-> **Methodological pitfalls in validating high-dimensional molecular diagnostic classifiers: a three-cohort empirical audit of data leakage, temporal spectrum bias, feature instability, and cross-platform calibration drift**
+> **Pre-deployment algorithmovigilance for machine-learning molecular diagnostics: an empirical audit of data leakage, calibration drift, and local recalibration requirements across three public transcriptomic cohorts**
 
 ---
 
